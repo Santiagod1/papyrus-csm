@@ -11170,6 +11170,59 @@
         "total": 44145.97142857143,
         "ganReal": 25243.79142857143
       }
+    },
+    {
+      "id": 244,
+      "codigo": "P0244",
+      "cliente": "zule",
+      "productoFinal": "parabolas para niños",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-02",
+      "materiales": [
+        {
+          "prodId": 41,
+          "cantidad": 2
+        },
+        {
+          "prodId": 125,
+          "cantidad": 42
+        },
+        {
+          "prodId": 73,
+          "cantidad": 1
+        },
+        {
+          "prodId": 110,
+          "cantidad": 1
+        }
+      ],
+      "paginas": 44,
+      "tintas": "ambas",
+      "usosEquipo": 44,
+      "equipoId": "4",
+      "hsLuz": 1,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 0.5,
+      "valMo": 10000,
+      "margen": 30,
+      "total": 21687.14285714286,
+      "gananciaReal": 11506.142857142859,
+      "senia": 10843.57142857143,
+      "_c": {
+        "subMP": 2140.24,
+        "cTinta": 1057.76,
+        "cAmort": 6908,
+        "cLuz": 75,
+        "cDise": 0,
+        "cMo": 5000,
+        "cProd": 10181,
+        "sub": 15181,
+        "mrgV": 6506.142857142859,
+        "total": 21687.14285714286,
+        "ganReal": 11506.142857142859
+      }
     }
   ],
   "pedidos": [
