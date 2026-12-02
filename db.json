@@ -1143,7 +1143,7 @@
     "35": 18,
     "36": 48,
     "37": 25,
-    "38": 108,
+    "38": 107,
     "39": 100,
     "40": 0,
     "41": 0,
@@ -11055,6 +11055,67 @@
         "mrgV": 2968.028571428571,
         "total": 9893.42857142857,
         "ganReal": 7968.028571428571
+      }
+    },
+    {
+      "id": 242,
+      "codigo": "P0242",
+      "cliente": "zule",
+      "productoFinal": "agenda perpetua",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-02",
+      "materiales": [
+        {
+          "prodId": 12,
+          "cantidad": 1
+        },
+        {
+          "prodId": 38,
+          "cantidad": 1
+        },
+        {
+          "prodId": 70,
+          "cantidad": 1.5
+        },
+        {
+          "prodId": 125,
+          "cantidad": 138
+        },
+        {
+          "prodId": 40,
+          "cantidad": 0.5
+        },
+        {
+          "prodId": 4,
+          "cantidad": 1
+        }
+      ],
+      "paginas": 140,
+      "tintas": "ambas",
+      "usosEquipo": 50,
+      "equipoId": "4",
+      "hsLuz": 0,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 1,
+      "valMo": 10000,
+      "margen": 30,
+      "total": 37968.95238095238,
+      "gananciaReal": 21390.685714285715,
+      "senia": 18984.47619047619,
+      "_c": {
+        "subMP": 5362.666666666666,
+        "cTinta": 3365.6000000000004,
+        "cAmort": 7850,
+        "cLuz": 0,
+        "cDise": 0,
+        "cMo": 10000,
+        "cProd": 16578.266666666666,
+        "sub": 26578.266666666666,
+        "mrgV": 11390.685714285715,
+        "total": 37968.95238095238,
+        "ganReal": 21390.685714285715
       }
     }
   ],
