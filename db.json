@@ -11276,6 +11276,59 @@
         "total": 17772.438095238096,
         "ganReal": 10331.73142857143
       }
+    },
+    {
+      "id": 246,
+      "codigo": "P0246",
+      "cliente": "zule",
+      "productoFinal": "cuadernos para maestros",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-03",
+      "materiales": [
+        {
+          "prodId": 73,
+          "cantidad": 1
+        },
+        {
+          "prodId": 40,
+          "cantidad": 2
+        },
+        {
+          "prodId": 4,
+          "cantidad": 1
+        },
+        {
+          "prodId": 125,
+          "cantidad": 36
+        }
+      ],
+      "paginas": 38,
+      "tintas": "ambas",
+      "usosEquipo": 38,
+      "equipoId": "4",
+      "hsLuz": 1,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 0.5,
+      "valMo": 10000,
+      "margen": 30,
+      "total": 20939.600000000002,
+      "gananciaReal": 11281.880000000003,
+      "senia": 10469.800000000001,
+      "_c": {
+        "subMP": 2703.2,
+        "cTinta": 913.52,
+        "cAmort": 5966,
+        "cLuz": 75,
+        "cDise": 0,
+        "cMo": 5000,
+        "cProd": 9657.72,
+        "sub": 14657.72,
+        "mrgV": 6281.880000000003,
+        "total": 20939.600000000002,
+        "ganReal": 11281.880000000003
+      }
     }
   ],
   "pedidos": [
