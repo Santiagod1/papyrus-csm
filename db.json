@@ -11406,6 +11406,63 @@
         "total": 40422.50980392157,
         "ganReal": 22935.203137254906
       }
+    },
+    {
+      "id": 248,
+      "codigo": "P0248",
+      "cliente": "zule",
+      "productoFinal": "agenda pediatrica",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-04",
+      "materiales": [
+        {
+          "prodId": 4,
+          "cantidad": 1
+        },
+        {
+          "prodId": 40,
+          "cantidad": 1
+        },
+        {
+          "prodId": 73,
+          "cantidad": 0.5
+        },
+        {
+          "prodId": 72,
+          "cantidad": 13
+        },
+        {
+          "prodId": 46,
+          "cantidad": 1
+        }
+      ],
+      "paginas": 15,
+      "tintas": "ambas",
+      "usosEquipo": 15,
+      "equipoId": "4",
+      "hsLuz": 1,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 0.5,
+      "valMo": 10000,
+      "margen": 30,
+      "total": 15098.414285714285,
+      "gananciaReal": 9529.524285714286,
+      "senia": 7549.207142857143,
+      "_c": {
+        "subMP": 2778.29,
+        "cTinta": 360.6,
+        "cAmort": 2355,
+        "cLuz": 75,
+        "cDise": 0,
+        "cMo": 5000,
+        "cProd": 5568.889999999999,
+        "sub": 10568.89,
+        "mrgV": 4529.524285714286,
+        "total": 15098.414285714285,
+        "ganReal": 9529.524285714286
+      }
     }
   ],
   "pedidos": [
