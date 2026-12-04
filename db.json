@@ -1143,7 +1143,7 @@
     "35": 18,
     "36": 48,
     "37": 25,
-    "38": 106,
+    "38": 105,
     "39": 100,
     "40": 0,
     "41": 0,
@@ -11328,6 +11328,83 @@
         "mrgV": 6281.880000000003,
         "total": 20939.600000000002,
         "ganReal": 11281.880000000003
+      }
+    },
+    {
+      "id": 247,
+      "codigo": "P0247",
+      "cliente": "zule",
+      "productoFinal": "kit navideño",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-04",
+      "materiales": [
+        {
+          "prodId": 4,
+          "cantidad": 1
+        },
+        {
+          "prodId": 40,
+          "cantidad": 1
+        },
+        {
+          "prodId": 73,
+          "cantidad": 0.5
+        },
+        {
+          "prodId": 125,
+          "cantidad": 100
+        },
+        {
+          "prodId": 38,
+          "cantidad": 1
+        },
+        {
+          "prodId": 72,
+          "cantidad": 1
+        },
+        {
+          "prodId": 125,
+          "cantidad": 15
+        },
+        {
+          "prodId": 138,
+          "cantidad": 0.5
+        },
+        {
+          "prodId": 72,
+          "cantidad": 1
+        },
+        {
+          "prodId": 78,
+          "cantidad": 1
+        }
+      ],
+      "paginas": 119.5,
+      "tintas": "ambas",
+      "usosEquipo": 61,
+      "equipoId": "4",
+      "hsLuz": 2.5,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 1,
+      "valMo": 10000,
+      "margen": 32,
+      "total": 40422.50980392157,
+      "gananciaReal": 22935.203137254906,
+      "senia": 20211.254901960787,
+      "_c": {
+        "subMP": 4850.026666666667,
+        "cTinta": 2872.7799999999997,
+        "cAmort": 9577,
+        "cLuz": 187.5,
+        "cDise": 0,
+        "cMo": 10000,
+        "cProd": 17487.306666666667,
+        "sub": 27487.306666666667,
+        "mrgV": 12935.203137254906,
+        "total": 40422.50980392157,
+        "ganReal": 22935.203137254906
       }
     }
   ],
