@@ -11463,6 +11463,51 @@
         "total": 15098.414285714285,
         "ganReal": 9529.524285714286
       }
+    },
+    {
+      "id": 249,
+      "codigo": "P0249",
+      "cliente": "zule",
+      "productoFinal": "calendarios",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-04",
+      "materiales": [
+        {
+          "prodId": 125,
+          "cantidad": 2.5
+        },
+        {
+          "prodId": 85,
+          "cantidad": 1
+        }
+      ],
+      "paginas": 3.5,
+      "tintas": "ambas",
+      "usosEquipo": 3.5,
+      "equipoId": "4",
+      "hsLuz": 0.2,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 0,
+      "valMo": 10000,
+      "margen": 50,
+      "total": 1710.28,
+      "gananciaReal": 855.14,
+      "senia": 855.14,
+      "_c": {
+        "subMP": 206.5,
+        "cTinta": 84.14,
+        "cAmort": 549.5,
+        "cLuz": 15,
+        "cDise": 0,
+        "cMo": 0,
+        "cProd": 855.14,
+        "sub": 855.14,
+        "mrgV": 855.14,
+        "total": 1710.28,
+        "ganReal": 855.14
+      }
     }
   ],
   "pedidos": [
