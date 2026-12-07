@@ -1103,6 +1103,14 @@
       "presentacion": "20",
       "unidades": 20,
       "costoTotal": 12200
+    },
+    {
+      "id": 139,
+      "nombre": "resma 90 a5",
+      "tipo": "Papel",
+      "presentacion": "500",
+      "unidades": 500,
+      "costoTotal": 5800
     }
   ],
   "stock": {
@@ -1243,7 +1251,8 @@
     "135": 0,
     "136": 0,
     "137": 0,
-    "138": 0
+    "138": 0,
+    "139": 0
   },
   "equipos": [
     {
