@@ -468,9 +468,9 @@
       "id": 59,
       "nombre": "Resma70g",
       "tipo": "Papel",
-      "presentacion": "100 Hojas",
-      "unidades": 100,
-      "costoTotal": 14000
+      "presentacion": "500 Hojas",
+      "unidades": 500,
+      "costoTotal": 6400
     },
     {
       "id": 60,
