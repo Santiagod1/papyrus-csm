@@ -1151,7 +1151,7 @@
     "35": 18,
     "36": 48,
     "37": 25,
-    "38": 104,
+    "38": 103,
     "39": 100,
     "40": 0,
     "41": 0,
@@ -11626,6 +11626,55 @@
         "mrgV": 11501.425714285713,
         "total": 38338.08571428571,
         "ganReal": 21501.425714285713
+      }
+    },
+    {
+      "id": 252,
+      "codigo": "P0252",
+      "cliente": "zule",
+      "productoFinal": "anotadores A6",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-08",
+      "materiales": [
+        {
+          "prodId": 38,
+          "cantidad": 1
+        },
+        {
+          "prodId": 46,
+          "cantidad": 13
+        },
+        {
+          "prodId": 125,
+          "cantidad": 125
+        }
+      ],
+      "paginas": 13,
+      "tintas": "ambas",
+      "usosEquipo": 13,
+      "equipoId": "4",
+      "hsLuz": 0,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 0.8,
+      "valMo": 10000,
+      "margen": 30,
+      "total": 20444.55238095238,
+      "gananciaReal": 14133.365714285714,
+      "senia": 10222.27619047619,
+      "_c": {
+        "subMP": 3957.666666666667,
+        "cTinta": 312.52,
+        "cAmort": 2041,
+        "cLuz": 0,
+        "cDise": 0,
+        "cMo": 8000,
+        "cProd": 6311.1866666666665,
+        "sub": 14311.186666666666,
+        "mrgV": 6133.365714285714,
+        "total": 20444.55238095238,
+        "ganReal": 14133.365714285714
       }
     }
   ],
