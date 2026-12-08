@@ -11601,7 +11601,7 @@
           "cantidad": 2
         }
       ],
-      "paginas": 204,
+      "paginas": 202,
       "tintas": "ambas",
       "usosEquipo": 50,
       "equipoId": "4",
@@ -11611,21 +11611,21 @@
       "hsMo": 1,
       "valMo": 10000,
       "margen": 30,
-      "total": 38338.08571428571,
-      "gananciaReal": 21501.425714285713,
-      "senia": 19169.042857142857,
+      "total": 38269.4,
+      "gananciaReal": 21480.82,
+      "senia": 19134.7,
       "_c": {
         "subMP": 3970,
-        "cTinta": 4904.16,
+        "cTinta": 4856.08,
         "cAmort": 7850,
         "cLuz": 112.5,
         "cDise": 0,
         "cMo": 10000,
-        "cProd": 16836.66,
-        "sub": 26836.66,
-        "mrgV": 11501.425714285713,
-        "total": 38338.08571428571,
-        "ganReal": 21501.425714285713
+        "cProd": 16788.58,
+        "sub": 26788.58,
+        "mrgV": 11480.82,
+        "total": 38269.4,
+        "ganReal": 21480.82
       }
     },
     {
