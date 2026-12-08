@@ -11676,6 +11676,47 @@
         "total": 20444.55238095238,
         "ganReal": 14133.365714285714
       }
+    },
+    {
+      "id": 253,
+      "codigo": "P0253",
+      "cliente": "Andres",
+      "productoFinal": "Stickers",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-08",
+      "materiales": [
+        {
+          "prodId": 70,
+          "cantidad": 5
+        }
+      ],
+      "paginas": 5,
+      "tintas": "ambas",
+      "usosEquipo": 5,
+      "equipoId": "4",
+      "hsLuz": 2,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 1,
+      "valMo": 10000,
+      "margen": 36,
+      "total": 20008.125,
+      "gananciaReal": 17202.925,
+      "senia": 10004.0625,
+      "_c": {
+        "subMP": 1750,
+        "cTinta": 120.20000000000002,
+        "cAmort": 785,
+        "cLuz": 150,
+        "cDise": 0,
+        "cMo": 10000,
+        "cProd": 2805.2,
+        "sub": 12805.2,
+        "mrgV": 7202.924999999999,
+        "total": 20008.125,
+        "ganReal": 17202.925
+      }
     }
   ],
   "pedidos": [
