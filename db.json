@@ -12229,6 +12229,21 @@
       "pagadoCompleto": false,
       "total": 38338.08571428571,
       "senia": 19169.042857142857
+    },
+    {
+      "id": 37,
+      "codigo": "PED037",
+      "cliente": "jere",
+      "fecha": "2026-12-08",
+      "entrega": "",
+      "estado": "Presupuestado",
+      "obs": "",
+      "presupId": 250,
+      "variante": "Estándar",
+      "seniaPagada": false,
+      "pagadoCompleto": false,
+      "total": 47741.35238095239,
+      "senia": 23870.676190476195
     }
   ]
 }
