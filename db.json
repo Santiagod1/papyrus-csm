@@ -12214,6 +12214,21 @@
       "pagadoCompleto": true,
       "total": 1926.4857142857143,
       "senia": 963.2428571428571
+    },
+    {
+      "id": 36,
+      "codigo": "PED036",
+      "cliente": "cami sv",
+      "fecha": "2026-12-08",
+      "entrega": "",
+      "estado": "Presupuestado",
+      "obs": "",
+      "presupId": 251,
+      "variante": "Estándar",
+      "seniaPagada": false,
+      "pagadoCompleto": false,
+      "total": 38338.08571428571,
+      "senia": 19169.042857142857
     }
   ]
 }
