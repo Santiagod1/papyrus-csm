@@ -1111,6 +1111,14 @@
       "presentacion": "500",
       "unidades": 500,
       "costoTotal": 5800
+    },
+    {
+      "id": 140,
+      "nombre": "Monedas de choco",
+      "tipo": "Especial",
+      "presentacion": "60",
+      "unidades": 60,
+      "costoTotal": 23490
     }
   ],
   "stock": {
@@ -1252,7 +1260,8 @@
     "136": 0,
     "137": 0,
     "138": 0,
-    "139": 0
+    "139": 0,
+    "140": 0
   },
   "equipos": [
     {
