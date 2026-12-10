@@ -11791,6 +11791,47 @@
         "total": 50999.49444444445,
         "ganReal": 25299.848333333335
       }
+    },
+    {
+      "id": 255,
+      "codigo": "P0255",
+      "cliente": "Tami",
+      "productoFinal": "Envoltorio",
+      "variante": "Estándar",
+      "cantidad": 0,
+      "fecha": "2026-12-10",
+      "materiales": [
+        {
+          "prodId": 70,
+          "cantidad": 9
+        }
+      ],
+      "paginas": 9,
+      "tintas": "ambas",
+      "usosEquipo": 9,
+      "equipoId": "4",
+      "hsLuz": 0,
+      "hsDise": 0,
+      "valDise": 18000,
+      "hsMo": 1,
+      "valMo": 10000,
+      "margen": 40,
+      "total": 24632.26666666667,
+      "gananciaReal": 19852.90666666667,
+      "senia": 12316.133333333335,
+      "_c": {
+        "subMP": 3150,
+        "cTinta": 216.36,
+        "cAmort": 1413,
+        "cLuz": 0,
+        "cDise": 0,
+        "cMo": 10000,
+        "cProd": 4779.360000000001,
+        "sub": 14779.36,
+        "mrgV": 9852.90666666667,
+        "total": 24632.26666666667,
+        "ganReal": 19852.90666666667
+      }
     }
   ],
   "pedidos": [
