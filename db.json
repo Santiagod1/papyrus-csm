@@ -11748,33 +11748,37 @@
         {
           "prodId": 70,
           "cantidad": 9
+        },
+        {
+          "prodId": 141,
+          "cantidad": 1
         }
       ],
       "paginas": 9,
       "tintas": "ambas",
-      "usosEquipo": 9,
+      "usosEquipo": 0,
       "equipoId": "4",
       "hsLuz": 1,
       "hsDise": 0,
       "valDise": 18000,
       "hsMo": 1,
       "valMo": 10000,
-      "margen": 30,
-      "total": 21220.51428571429,
-      "gananciaReal": 16366.154285714289,
-      "senia": 10610.257142857145,
+      "margen": 20,
+      "total": 49576.7,
+      "gananciaReal": 19915.339999999997,
+      "senia": 24788.35,
       "_c": {
-        "subMP": 3150,
+        "subMP": 29370,
         "cTinta": 216.36,
-        "cAmort": 1413,
+        "cAmort": 0,
         "cLuz": 75,
         "cDise": 0,
         "cMo": 10000,
-        "cProd": 4854.360000000001,
-        "sub": 14854.36,
-        "mrgV": 6366.154285714289,
-        "total": 21220.51428571429,
-        "ganReal": 16366.154285714289
+        "cProd": 29661.36,
+        "sub": 39661.36,
+        "mrgV": 9915.339999999997,
+        "total": 49576.7,
+        "ganReal": 19915.339999999997
       }
     },
     {
