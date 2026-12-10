@@ -1119,6 +1119,14 @@
       "presentacion": "60",
       "unidades": 60,
       "costoTotal": 23490
+    },
+    {
+      "id": 141,
+      "nombre": "Kit golosinas",
+      "tipo": "Especial",
+      "presentacion": "1",
+      "unidades": 1,
+      "costoTotal": 26220
     }
   ],
   "stock": {
@@ -1261,7 +1269,8 @@
     "137": 0,
     "138": 0,
     "139": 0,
-    "140": 0
+    "140": 0,
+    "141": 0
   },
   "equipos": [
     {
